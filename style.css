@@ -120,3 +120,38 @@ footer{padding:22px 0 28px;font-size:.9rem;color:#b4c3d0}
 }
 @media(max-width:370px){nav{font-size:.85rem}.actions .button{font-size:.95rem;padding-inline:3px}.actions small{font-size:.76rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
+
+.links{display:flex;align-items:baseline;gap:18px;margin-top:9px}
+.protect{color:var(--mint);font-size:.9rem;font-weight:600}
+.protect:hover,.questions a{text-decoration:underline;text-underline-offset:4px}
+.links .help{padding-left:18px;border-left:1px solid #415563;line-height:1.12}
+.privacy{border-top:1px solid var(--rule);padding:36px 1.2% 28px}
+.privacyIntro{display:grid;grid-template-columns:minmax(0,36%) 1fr;align-items:center;gap:4%}
+.privacyPhoto{height:100%;min-height:270px;position:relative;border-radius:12px;overflow:hidden}
+.privacyPhoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.privacy h3{margin:14px 0 6px;font-size:1.15rem}
+.privacy p{color:#dae2ea;line-height:1.83}
+.privacy p+p{margin-top:8px}
+.privacy .boundary{color:var(--sub);font-size:.935rem;line-height:1.7}
+.questions{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;column-gap:5%;align-items:start}
+.questions details{margin:0;padding:15px 0}
+.questions summary{color:#edf5fc;line-height:1.7}
+.questions p{font-size:1rem}
+.questions a{color:var(--mint)}
+@media(max-width:860px){
+  .privacy{padding:26px 1%}
+  .privacyIntro{grid-template-columns:1fr;gap:18px}
+  .privacyPhoto{min-height:0;aspect-ratio:2.25;height:auto}
+  .privacyPhoto img{object-position:50% 55%}
+  .questions{grid-template-columns:1fr;margin-top:21px}
+  .questions details{padding:12px 0}
+}
+@media(max-width:480px){
+  .links{gap:12px}
+  .links .help{padding-left:12px}
+  .privacyPhoto{aspect-ratio:1.78}
+  .privacy{padding:23px 0 14px}
+  .privacy h3{margin-top:10px}
+  .questions summary{padding-left:17px;text-indent:-17px}
+}
+@media(max-width:360px){.links{gap:8px}.links .help{padding-left:8px}.links a{font-size:.83rem}}
