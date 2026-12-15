@@ -1,6 +1,7 @@
 {
-  "versionName": "1.8.15",
-  "sha256": "cd4f750c643fb5603250a9510c6a7afd323afc1032654c507e0a26a8354e8946",
-  "size": 3370496,
-  "signature": "jZZtZjuU87nxXJr1WbB1NP4NiBVBOgGTo36BoX84A97/AGv4wYT+fXGFRACP604yHoNh0lW3HNf5HMi29qjzOgOsPMFo3DbPUoh0zYLy1gQsOYQGN7m0FrTBQDUwDfXtpS81JR/ihGwk/CRhw/GHLZgal2wtDBCkRvw0edh7iEfhjY7omlKe2x2oqhalNDmKYIIANvCdaU/ILaw6dmjZ+0ERZi1OgVWlUH7T/OHYsRsaAaZeySgSpaOePLimR/TbLBuNvp6yYUJBdyJa4a3OvKr6ITXtEsSAMVHRAwYx9J2V81dhxdKpu2mX5Lza33RWw7R0CsfrfH+r2xvOzutEQ7S7Dh/u3iPXQA+aH75Xg0QkJ2J8ADvqPI76PRgjR26A2DsSNJt5q+ly83afjXIoG2yoG+blZjVmn/I/zysWnmQMtn0o1+HgfA9hW1ssFAtKaEt9GKTTiBSn02M9M+kxUjR8Bs0b9er/pbOouoKFqeDaqZ8wtsCXWWg6iBDqCJ2p"
+  "versionName": "1.8.16",
+  "sha256": "a96d71b28e2059290c12529aad095bac7b88da77b35d29d4260e1eda10db7f17",
+  "size": 3376640,
+  "notes": "ICHNAIA · 1.8.16\n手机开单或扫码后，空闲的电脑和 M9 可自动显示同账号的入库进度。\nM9 使用独立安装包，支持机身扫码键。接手单据后再扫码登记。",
+  "signature": "e1xJyaVKFETBwCJEiIAEBtoEXJ5rH9EPSxE6lUPYa1rxlb/nqsAFnjzWtk2beq4yVkLFUHM8nyg/TOfzHh+s9U945Avn4ueHZMBpyXSBR0vNo41oh67wHGWJ1gOqkl7PYGySFgxDIoX0ZigP/xxWYuGFfXmGxceaMBsFSepg0m4F3JFEQC1f8gVlvc3DE2D8/rmNkqvt/bQ5JDgdrJZ9YM3I1g3PUFuvZEp3vF3YGSSgnmMS/QLyyEHAN7swZI2yg4sC7PqFBKizWw+squtPhi9isb05xrZhQwfo8qiLCc6Ff8tdjUDebTkeZ6COvrR4aKztIU0EQRzZP+Ik0ClrlfUhLqRJ2cCRsb2CkWQuG45bRsxixS2J+vZ+Me1vS8+dhE+fRm9UOPrg9/SKcM3yMlM0NXJzWrzRwgBpr6C5XqlNgWzfS0tlFXPAS8IVvmE8meZ3b/dIHAe7vef7mTxm/sOTbh1YoML55ur9QrMcY157Jy9mFYjZAWDK4e4u2kWq"
 }
