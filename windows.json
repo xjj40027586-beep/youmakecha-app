@@ -1,7 +1,7 @@
 {
-  "versionName": "1.8.18",
-  "sha256": "d8d94307ea548ea9d62f833b4e2fe600ffaed628a4001a946c6dad6bb27e1fa0",
-  "size": 3418624,
-  "notes": "ICHNAIA · 扫码溯源 1.8.18\n手机连拍时，安卓端自动选取较清晰的画面，电脑端合并多帧细节，减少移动时的小码漏扫。\n请同时更新两端，再用同一 Wi-Fi 连接。反光或移动过快仍可能漏扫，请对照实物复核。",
-  "signature": "bAZQjF22IiiCf4v2Bwp5pxr603j1+JQlsnbGhA1G05hGxFzGzZQobw7g1rPiQO7hEdEnzz3mzQ4fihMRsWaKJf8NByq3vhzSIRR3mmpO1sx+/K32sd4QnvywysCC4bzQmlYBS3kP++R6LkL/781z88fMq8e6VtFbjXb2TSW8PowKp02dfN0jYn/B1U3OE/RQ28TyKzcpbFaLNN9MqLzzv2A4qFlNkK2FBckRNDUbpacFUYdCqiyRgh2nB8eNesi6tD1Q5mPo4hmvD3vsci6sugRaQxVVkQslAW8tevRnVR7SlxTvDiJpRuHh0Cte4TVvtwq2qzmwvcFkPsNBI0XHGIjkAzxkLg8Bj3ia9HhlZT1TC+qpndEJHlBEPX/tA4oEqZ1+H1mrBX1V8mu7fUh7qUZn2MbMJECyGrBvwLmi+ZoXishT755FcqYNnJig/BXPW+6akf2HE5ctUoelEwUYOILJoE/O43BqY91aUSqdGzvXo5PMPQpcsqGRMzghE0qX"
+  "versionName": "1.8.19",
+  "sha256": "f3947aacc76ee4d4309308d0ca369f58ad1322c36e761424882696f9d802c00e",
+  "size": 3487744,
+  "notes": "ICHNAIA · 扫码溯源 1.8.19\n新增送货单、客户与供应商对账、周报和月报。报表可筛选、排序、复制多行或导出 Excel。对外单据不含价格。\n当前库存可设预警值，工作待办可记录到货、交接和核对。预警值和待办只保存在本机。",
+  "signature": "qf7czgCSDjsEDN9uFEd2MRVuYHSG5ZQa1OCSuGdDpnJQI66nuOQ7RPwqvjQzafGnJQz4Ev4MgC6BHZtwbqK2WU7Lt3cjMcyfxa45Lr30qeQBmo66hES2O1PNCIM8DidTtu7lX4fKcfc74sHYcsBy3R9Wtok1jLVvm73TkQx46XxhAx+5WEDUSvbKolcfk4LX/gP5D9jOj4d7xpmAFLqaKc33Sg+mlVkfxUDqeDCphXroc7XYwbuM8lTGG8x/fzBA7Bh5ZJ27GK4+C0e5Ml2D2wXrdbyC22XQ8IlSAIDpW1himukcjJ9q43p/Dhk9S2TZS7YznaTxn3dLAKzjQ1Q/IrqGenryuRXGWMdF3SmI+pNDNN+B/r2ZNP9fcxba6YitwQrbMFWER5LH9ce5PMBaDRPH0y2CZuSgj6PP8zSmBvjNwLgprp3mVCTYqioVS24xhOtusHG0ty0H50R+eJXc1o0jvTS3bOjB6MYBPoV1CMyNZfRoeKitF/zcRfZJWWRs"
 }
